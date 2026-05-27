@@ -1,0 +1,34 @@
+<mvc:View controllerName="com.databinding.controller.mainview"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:form="sap.ui.layout.form">
+
+    <Page id="page" title="{i18n>title}">
+        <content>
+
+            <Panel expand="true" expandable="true" headerText="DataBinding">
+
+                <form:SimpleForm layout="ResponsiveGridLayout" columnsXL="2" emptySpanS="3" labelSpanL="2" backgroundDesign="Transparent">
+
+                    <Label text="{i18n>name}" />
+
+
+                    <Input value="{twowaymodel>/name}" />
+
+                    <Label text="{i18n>name} (2-way)-Response" />
+
+
+                    <Input value="{twowaymodel>/name}" />
+
+                    <Label text="{i18n>name} (1-way)" />
+
+
+                    <Input value="{oneWayModel>/name}" />
+
+                </form:SimpleForm>
+            </Panel>
+
+        </content>
+    </Page>
+
+</mvc:View>     
